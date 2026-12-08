@@ -1,23 +1,11 @@
-# Student Profile & Grade Calculator
-## Description
-A console application written in Python to manage
-student information and calculate grades.
-## Features
-- Add student information
-- Add grades (0-100)
-- View all grades
-- Calculate average grade
-- Show highest and lowest grades
-- Determine grade category (A, B, C, D, F)
-- Show Pass/Fail status
-- Validate user input
-## Technologies
-- Python 3
-## How to Run
-1. Download or clone the repository.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run the command:
-python main.py
-## Author
-Student Name
+# Калькулятор для оценки студента
+
+Консольный скрипт на Python для ввода данных студента, добавления оценок и расчёта статистики успеваемости.
+
+## Возможности
+
+1. **Ввод данных студента** — сохраняет имя, фамилию и возраст в список `fio`, очищая предыдущие данные студента и список оценок.
+2. **Добавление оценки** — добавляет оценку в диапазоне от `1` до `100` в список `assessments`.
+3. **Просмотр оценок** — выводит текущий список оценок в консоль.
+4. **Расчёт итогового результата** — вычисляет количество оценок, сумму, средний показатель, максимум, минимум и категорию (`A`–`F`).
+5. **Выход** — выводит сообщение о выходе из программы.
