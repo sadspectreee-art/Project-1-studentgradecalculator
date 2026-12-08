@@ -1,4 +1,4 @@
-ocenki = []
+assessments = []
 fio = []
 
 while True:
@@ -11,43 +11,43 @@ while True:
 
     choice = input('Выберите действие от 1 до 5: ').strip()
     if choice == '1':
-        ocenki.clear()
+        assessments.clear()
         fio.clear()
         name = input('введите имя')
         fio.append(name)
         if name == '':
             print('нельзя оставить пустым')
-        familia = input('введите фамилию')
-        fio.append(familia)
-        if familia == '':
+        surname = input('введите фамилию')
+        fio.append(surname)
+        if surname == '':
             print('нельзя оставить пустым')
-        vosrast = int(input('Введите возраст'))
-        fio.append(vosrast)
-        if 5> vosrast or vosrast > 100:
+        age = int(input('Введите возраст'))
+        fio.append(age)
+        if 5> age or age > 100:
             print('Возраст не соответсвует указанному диапазону')
         else:
             print('готово')
 
     elif choice == '2':
-        ocenka = int(input('Добавьте оценку'))
-        if 0 < ocenka <= 100:
-            ocenki.append(ocenka)
-            print('добавлена',ocenki,)
+        assessmentss = int(input('Добавьте оценку'))
+        if 0 < assessmentss <= 100:
+            assessments.append(assessmentss)
+            print('добавлена',assessments,)
         else:
             print('Введите значение от 0 до 100!')
 
 
     elif choice == '3':
-        print(ocenki)
+        print(assessments)
 
     elif choice == '4':
-         print(f'\nКоличество оценок: {len(ocenki)}')
-         summa = sum(ocenki)
+         print(f'\nКоличество оценок: {len(assessments)}')
+         summa = sum(assessments)
          srball = summa / 2
          print(f'Средний Балл {srball}')
-         km = max(ocenki)
+         km = max(assessments)
          print(f'Максимальная оценка: {km}')
-         mk = min(ocenki)
+         mk = min(assessments)
          print(f'Минимальная оценка: {mk}')
          if 90 <= summa <= 100:
                 print(f'Сдал, Категория A')
@@ -59,7 +59,7 @@ while True:
              print(f'Сдал, Категория D')
          if 60 > summa:
              print(f'Не сдал, Категория F')
-         print (ocenki)
+         print (assessments)
 
 
 
